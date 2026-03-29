@@ -1,0 +1,7 @@
+{
+  "name": "Gen Z Sorting Hat",
+  "description": "A voice-interactive Hogwarts Sorting Hat that speaks Banglish and Gen Z slang.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
